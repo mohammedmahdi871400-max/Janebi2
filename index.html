@@ -1,0 +1,3378 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>janebi</title>
+    <link rel="stylesheet" href="./src/main.css" />
+    <link rel="stylesheet" href="./fontawesome-free-7.1.0-web/css/all.css" />
+    <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css" />
+  </head>
+  <body dir="rtl" class="bg-[#fafafa]">
+    <!--menu start-->
+    <nav class="w-[100%] sticky">
+      <div id="ersal" class="w-[98%] h-[60px] mx-auto justify-center flex">
+        <!-- <span class="font-bold pt-4">ارسال</span>
+        <span class="text-red-700 font-bold pt-4">رایگان</span>
+        <span class="font-bold pt-4"> :برای خرید اول با کد</span>
+        <span class="text-red-700 font-bold pt-4">FREE07</span> -->
+      </div>
+      <div class="w-full h-[4px] bg-[#0089FF]"></div>
+      <div
+        class="flex flex-col md:flex-row w-[98%] mx-auto justify-between backdrop-blur-2xl"
+      >
+        <!-- res -->
+        <div class="mt-3 flex flex-nowrap w-[95%] mx-auto md:w-[16%]">
+          <div class="w-[20%] h-[32px] mt-7 md:hidden">
+            <a href="" class="w-full h-full">
+              <i class="fa-solid fa-bars text-[23px] text-[gray] "></i>
+            </a>
+          </div>
+          <div class="w-[35%] mx-auto md:w-[70%]">
+            <img src="./img/janebi-logo.svg" alt="" class="w-[100%] h-[100%]" />
+          </div>
+          <div class="md:hidden w-[25%] text-center h-[65%] mt-7">
+            <a href="#" class="w-full h-full">
+              <i class="fa-solid fa-cart-shopping text-[23px] text-[gray]"></i>
+            </a>
+          </div>
+        </div>
+        <!-- res -->
+
+        <div class="w-[95%] mx-auto md:w-[55%]">
+          <div id="input" class="w-[100%] mx-auto md:w-full h-1/2 flex mt-[10px]">
+            <!-- <input
+              placeholder="دنبال چه لوازمی هستید؟"
+              class="text-[#797676] bg-[#F6F6F6] w-[95%] h-[38px] rounded-[5px] rounded-tl-none rounded-bl-none px-3"
+              type="search"
+              name=" search"
+              id="search"
+            />
+            <div
+              class="w-[38px] h-[38px] bg-[#F6F6F6] rounded-[5px] rounded-r-none"
+            >
+              <i
+                class="fa-solid fa-magnifying-glass fa-xl text-[#797676] pt-5"
+              ></i>
+            </div> -->
+          </div>
+          <!--  -->
+          <div
+            id="holder" class="hidden md:block w-[80%] h-1/2 flex flex-nowrap justify-between inline-flex"
+          >
+            <!-- <div class="hidden md:inline-block">
+              <a
+                class="hidden md:inline-block text-[10px] text-[#7e7e7e] w-full"
+                href="#"
+                >هولدر موبایل</a
+              >
+            </div>
+            <div class="hidden md:inline-block mx-2">
+              <a
+                class="hidden md:inline-block text-[10px] text-[#7e7e7e] w-full"
+                href="#"
+                >هندزفری بلوتوث</a
+              >
+            </div>
+            <div class="hidden md:inline- mx-2">
+              <a
+                class="hidden md:inline-block text-[10px] text-[#7e7e7e] w-full"
+                href="#"
+                >پاور بانک</a
+              >
+            </div>
+            <div class="hidden md:inline-block mx-2">
+              <a
+                class="hidden md:inline-block text-[10px] text-[#7e7e7e] w-full"
+                href="#"
+                >اسپیکر بلوتوث</a
+              >
+            </div>
+            <div class="hidden md:inline-block mx-2">
+              <a
+                class="hidden md:inline-block text-[10px] text-[#7e7e7e] w-full"
+                href="#"
+                >تجهیزات سلامتی</a
+              >
+            </div>
+            <div class="hidden md:inline-block mx-2">
+              <a
+                class="hidden md:inline-block text-[10px] text-[#7e7e7e] w-full"
+                href="#"
+                >کوله و کیف لپ تاپ</a
+              >
+            </div>
+            <div class="hidden md:inline-block mx-2">
+              <a
+                class="hidden md:inline-block text-[10px] text-[#7e7e7e] w-full"
+                href="#"
+                >مبدل و رابط</a
+              >
+            </div>
+            <div class="hidden md:inline-block mx-2">
+              <a
+                class="hidden md:inline-block text-[10px] text-[#7e7e7e] w-full"
+                href="#"
+                >هندزفری</a
+              >
+            </div> -->
+          </div>
+        </div>
+        <div id="login" class="hidden md:flex w-[16%] h-[64px] justify-evenly mt-[10px]">
+          <!-- <div class="w-[75%] h-[65%] flex justify-between border-r-gray-500">
+            <div class="md:w-[50px] h-full text-center">
+              <a href="#" class="w-full h-full">
+                <i class="fa-solid fa-user fa-2x text-[#57595c]"></i
+              ></a>
+            </div>
+            <div class="md:w-[65%] h-full">
+              <a href="#" class="w-full h-full">
+                <p class="text-[10px] text-[#7e7e7e]">خوش آمدی</p>
+                <p class="text-[10px] font-bold text-[#333]">
+                  ورود به حساب کاربری
+                </p>
+              </a>
+            </div>
+          </div>
+          <div class="md:w-[1px] h-[50%] bg-[#c4c3c3]"></div>
+          <div class="md:w-[25%] text-center h-[65%]">
+            <a href="#" class="w-full h-full">
+              <i class="fa-solid fa-cart-shopping fa-2x text-[#57595c]"></i>
+            </a>
+          </div> -->
+        </div>
+      </div>
+    </nav>
+    <!--menu end-->
+    <!--  start container -->
+    <div class="w-[95%] h-[1px] bg-[gray] mx-auto md:hidden"></div>
+    <div
+     id="container" class="hidden md:block w-[98%] mx-auto flex mt-4 border-b-[1px] border-[#E6E6E6]"
+    >
+      <div
+        class="hidden md:inline-block w-[14%] h-full bg-[#0089ff] flex flex-nowrap rounded-[4px] rounded-bl-none rounded-br-none"
+      >
+        <a
+          href="#"
+          class="w-full h-full flex flex-nowrap justify-evenly items-center"
+        >
+          <i class="fa-solid fa-bars fa-2x text-white"></i>
+          <span class="flex text-white text-[14px] font-semibold"
+            >دسته‌بندی محصولات</span
+          >
+        </a>
+      </div>
+      <!-- <div class="hidden md:inline-block w-[10%] h-full">
+        <a
+          href="#"
+          class="w-full h-full inline-block flex justify-center align-sub"
+        >
+          <span class="text-[#2e343b] text-[14px] flex justify-center">
+            پیشنهاد ویژه
+          </span>
+        </a>
+      </div>
+      <div class="hidden md:inline-block w-[10%] h-full">
+        <a
+          href="#"
+          class="w-full h-full inline-block flex justify-center align-sub"
+        >
+          <span class="text-[#2e343b] text-[14px] flex justify-center">
+            پرفروش ترین
+          </span>
+        </a>
+      </div>
+      <div class="hidden md:inline-block w-[10%] h-full">
+        <a
+          href="#"
+          class="w-full h-full inline-block flex justify-center align-sub"
+        >
+          <span class="text-[#2e343b] text-[14px] flex justify-center">
+            جدیدترین ها
+          </span>
+        </a>
+      </div>
+      <div class="hidden md:inline-block w-[10%] h-full">
+        <a
+          href="#"
+          class="w-full h-full inline-block flex justify-center align-sub"
+        >
+          <span class="text-[#2e343b] text-[14px] flex justify-center">
+            وبلاگ
+          </span>
+        </a>
+      </div> -->
+    </div>
+    <!--  end container -->
+    <!-- start circel -->
+
+    <div class="w-[100%] h-[135px] my-5">
+      <div id="story" class="w-[80%] h-full mx-auto flex justify-between">
+        <!-- <div class="w-[75px] h-[75px] rounded-[50%] justify-evenly mt-2 border">
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/circe.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ابزار</span
+          >
+        </div> -->
+        <!-- <div class="w-[75px] h-[75px] rounded-[50%] justify-evenly mt-2 border">
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/cir1.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >کوله بنج</span
+          >
+        </div>
+        <div class="w-[75px] h-[75px] rounded-[50%] justify-evenly mt-2 border">
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/cir2.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ریش تراش</span
+          >
+        </div>
+        <div class="w-[75px] h-[75px] rounded-[50%] justify-evenly mt-2 border">
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/cir3.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >فندک اتمی</span
+          >
+        </div>
+        <div class="w-[75px] h-[75px] rounded-[50%] border justify-evenly mt-2">
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/cir4.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ماوس گیمینگ</span
+          >
+        </div>
+        <div class="w-[75px] h-[75px] rounded-[50%] border justify-evenly mt-2">
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/cir5.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ابزار</span
+          >
+        </div>
+        =================================================
+        <div
+          class="hidden md:inline-block w-[75px] h-[75px] rounded-[50%] border justify-evenly mt-2"
+        >
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/cir6.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ابزار</span
+          >
+        </div>
+        <div
+          class="hidden md:inline-block w-[75px] h-[75px] rounded-[50%] border justify-evenly mt-2"
+        >
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/cir7.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ابزار</span
+          >
+        </div>
+        <div
+          class="hidden md:inline-block w-[75px] h-[75px] rounded-[50%] border justify-evenly mt-2"
+        >
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/circe.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ابزار</span
+          >
+        </div>
+        <div
+          class="hidden md:inline-block w-[75px] h-[75px] rounded-[50%] border justify-evenly mt-2"
+        >
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/circe.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ابزار</span
+          >
+        </div>
+        <div
+          class="hidden md:inline-block w-[75px] h-[75px] rounded-[50%] border justify-evenly mt-2"
+        >
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/circe.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ابزار</span
+          >
+        </div>
+        <div
+          class="hidden md:inline-block w-[75px] h-[75px] rounded-[50%] border justify-evenly mt-2"
+        >
+          <a href="#" class="inline-blockw-full h-full">
+            <img
+              src="./img/circe.jpg"
+              alt=""
+              class="w-full h-full rounded-[50%] p-0.5"
+            />
+          </a>
+          <span class="text-[#2e343b] flex justify-center pt-1 text-[13px]"
+            >ابزار</span
+          >
+        </div>
+        ==========================================================
+         -->
+      </div>
+    </div>
+    <!-- end circel -->
+    <!-- start swiper1 -->
+    <div class="w-[95%] h-[325px] mx-auto my-15px rounded-[10px] shadow-2xl">
+      <div class="swiper mySwiper1">
+        <div id="slider1" class="swiper-wrapper">
+          <!-- <div class="swiper-slide">
+            <a href="#" class="w-full h-full inline-block rounded-[10px]">
+              <img
+                src="	https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+                alt=""
+                class="w-full h-full rounded-[10px]"
+              />
+            </a>
+          </div> -->
+          <!-- <div class="swiper-slide">
+            <a href="#" class="w-full h-full inline-block rounded-[10px]">
+              <img
+                src="	https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+                alt=""
+                class="w-full h-full rounded-[10px]"
+              />
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="#" class="w-full h-full inline-block rounded-[10px]">
+              <img
+                src="	https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+                alt=""
+                class="w-full h-full rounded-[10px]"
+              />
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="#" class="w-full h-full inline-block rounded-[10px]">
+              <img
+                src="	https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+                alt=""
+                class="w-full h-full rounded-[10px]"
+              />
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="#" class="w-full h-full inline-block rounded-[10px]">
+              <img
+                src="	https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+                alt=""
+                class="w-full h-full rounded-[10px]"
+              />
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a href="#" class="w-full h-full inline-block rounded-[10px]">
+              <img
+                src="	https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+                alt=""
+                class="w-full h-full rounded-[10px]"
+              />
+            </a>
+          </div> -->
+        </div>
+      </div>
+    </div>
+
+    <!-- end swiper1 -->
+
+    <!-- start swiper2 -->
+    <div
+      class="w-[95%] h-[635px] my-5 mx-auto rounded-[10px] bg-white shadow-2xl"
+    >
+      <div class="w-full h-[80px] flex justify-between items-center px-3">
+        <span class="text-[18px] text-[#2e343b] font-bold"> انبار تکانی</span>
+        <a href="#"
+          ><span class="text-[15px] text-cyan-400 font-light"
+            >مشاهده همه -->
+          </span></a
+        >
+      </div>
+      <!--////////////////////////////////////////////////// -->
+      <div class="w-[98%] h-[500px] m-auto">
+        <div class="swiper mySwiper2">
+          <div id="slider2" class="swiper-wrapper">
+            <!-- <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/529013.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/a1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/a2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/a3.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/a4.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/529013.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/529013.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/529013.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div> -->
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </div>
+    <!-- end swiper2 -->
+    <!-- start swiper3 -->
+    <div
+      class="w-[95%] h-[635px] my-5 mx-auto rounded-[10px] bg-white shadow-2xl"
+    >
+      <div class="w-full h-[80px] flex justify-between items-center px-3">
+        <span class="text-[18px] text-[#2e343b] font-bold"> کوله بنج</span>
+        <a href="#"
+          ><span class="text-[15px] text-cyan-400 font-light"
+            >مشاهده همه -->
+          </span></a
+        >
+      </div>
+      <!--////////////////////////////////////////////////// -->
+      <div class="w-[98%] h-[500px] m-auto">
+        <div class="swiper mySwiper2">
+          <div id="slider3" class="swiper-wrapper">
+            <!-- <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/b1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE
+                    BG-1801 Waterproof Multifunctional Laptop Backpack</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >18%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >5,800,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/b2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE
+                    BG-1801 Waterproof Multifunctional Laptop Backpack</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >18%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >5,800,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/b3.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE
+                    BG-1801 Waterproof Multifunctional Laptop Backpack</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >18%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >5,800,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/b4.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE
+                    BG-1801 Waterproof Multifunctional Laptop Backpack</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >18%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >5,800,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/b1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE
+                    BG-1801 Waterproof Multifunctional Laptop Backpack</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >18%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >5,800,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/b1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE
+                    BG-1801 Waterproof Multifunctional Laptop Backpack</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >18%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >5,800,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/b1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE
+                    BG-1801 Waterproof Multifunctional Laptop Backpack</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >18%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >5,800,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/b1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE
+                    BG-1801 Waterproof Multifunctional Laptop Backpack</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >18%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >5,800,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end swiper3 -->
+    <!-- start double -->
+    <div
+      id="double"
+      class="flex flex-col md:flex-row w-[95%] mx-auto justify-between"
+    >
+      <!-- <div class="w-[95%] mx-auto md:w-[49%] mb-4 md:mb-0">
+        <a href="#" class="">
+          <img
+            src="./img/c1.webp"
+            alt="Image 1"
+            class="rounded-[10px] w-full"
+          />
+        </a>
+      </div>
+      <div class="w-[95%] mx-auto md:w-[49%] h-full justify-between">
+        <a href="#" class="">
+          <img
+            src="./img/c2.webp"
+            alt="Image 2"
+            class="rounded-[10px] w-full"
+          />
+        </a>
+      </div> -->
+    </div>
+
+    <!-- end double -->
+
+    <!-- start swiper4 -->
+    <div
+      class="w-[95%] h-[635px] my-5 mx-auto rounded-[10px] bg-white shadow-2xl"
+    >
+      <div class="w-full h-[80px] flex justify-between items-center px-3">
+        <span class="text-[18px] text-[#2e343b] font-bold"
+          >محبوب ترین های شیائومی</span
+        >
+        <a href="#"
+          ><span class="text-[15px] text-cyan-400 font-light"
+            >مشاهده همه -->
+          </span></a
+        >
+      </div>
+      <!--////////////////////////////////////////////////// -->
+      <div class="w-[98%] h-[500px] m-auto">
+        <div class="swiper mySwiper2">
+          <div id="slider4" class="swiper-wrapper">
+            <!-- <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d3.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d4.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end swiper4 -->
+    <!-- start four imgs -->
+    <div
+      id="four"
+      class="flex flex-col md:flex-row w-[95%] mx-auto justify-between"
+    >
+      <!-- <div class="w-full md:w-[24%] h-full mb-4 md:mb-0">
+        <a href="#" class="inline-block h-full w-full">
+          <img
+            src="./img/e1.webp"
+            alt="Image 1"
+            class="w-full h-full rounded-[6px] object-cover"
+          />
+        </a>
+      </div>
+      <div class="w-full md:w-[24%] h-full mb-4 md:mb-0">
+        <a href="#" class="inline-block h-full w-full">
+          <img
+            src="./img/e2.webp"
+            alt="Image 2"
+            class="w-full h-full rounded-[6px] object-cover"
+          />
+        </a>
+      </div>
+      <div class="w-full md:w-[24%] h-full mb-4 md:mb-0">
+        <a href="#" class="inline-block h-full w-full">
+          <img
+            src="./img/e3.webp"
+            alt="Image 3"
+            class="w-full h-full rounded-[6px] object-cover"
+          />
+        </a>
+      </div>
+      <div class="w-full md:w-[24%] h-full mb-4 md:mb-0">
+        <a href="#" class="inline-block h-full w-full">
+          <img
+            src="./img/e4.webp"
+            alt="Image 4"
+            class="w-full h-full rounded-[6px] object-cover"
+          />
+        </a>
+      </div> -->
+    </div>
+
+    <!-- end four imgs -->
+    <!-- start swiper5 -->
+    <div
+      class="w-[95%] h-[635px] my-5 mx-auto rounded-[10px] bg-white shadow-2xl"
+    >
+      <div class="w-full h-[80px] flex justify-between items-center px-3">
+        <span class="text-[18px] text-[#2e343b] font-bold">خانه‌ی هوشمند</span>
+        <a href="#"
+          ><span class="text-[15px] text-cyan-400 font-light"
+            >مشاهده همه -->
+          </span></a
+        >
+      </div>
+      <!--////////////////////////////////////////////////// -->
+      <div class="w-[98%] h-[500px] m-auto">
+        <div class="swiper mySwiper2">
+          <div id="slider5" class="swiper-wrapper">
+            <!-- <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/f1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >25%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >1,199,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:3</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/f5.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/f3.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/f4.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end swiper5 -->
+    <!-- start swiper6 -->
+    <div
+      class="w-[95%] h-[635px] my-5 mx-auto rounded-[10px] bg-white shadow-2xl"
+    >
+      <div class="w-full h-[80px] flex justify-between items-center px-3">
+        <span class="text-[18px] text-[#2e343b] font-bold"
+          >جدیدترین محصولات</span
+        >
+        <a href="#"
+          ><span class="text-[15px] text-cyan-400 font-light"
+            >مشاهده همه -->
+          </span></a
+        >
+      </div>
+      <!--////////////////////////////////////////////////// -->
+      <div class="w-[98%] h-[500px] m-auto">
+        <div class="swiper mySwiper2">
+          <div id="slider6" class="swiper-wrapper">
+            <!-- <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/g1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3 mt-[40px]">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:1</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/g2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div> 
+                  <div class="w-[85%] flex m-auto my-3 mt-[40px]">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/g3.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                
+                  <div class="w-[85%] flex m-auto my-3 mt-[40px]">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/g4.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                
+                  <div class="w-[85%] flex m-auto my-3 mt-[40px]">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                 
+                  <div class="w-[85%] flex m-auto my-3 mt-[40px]">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                 
+                  <div class="w-[85%] flex m-auto my-3 mt-[40px]">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  
+                  <div class="w-[85%] flex m-auto my-3 mt-[40px]">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end swiper6 -->
+    <!-- start swiper7 -->
+    <div
+      class="w-[95%] h-[635px] my-5 mx-auto rounded-[10px] bg-white shadow-2xl"
+    >
+      <div class="w-full h-[80px] flex justify-between items-center px-3">
+        <span class="text-[18px] text-[#2e343b] font-bold">محصولات داغ</span>
+        <a href="#"
+          ><span class="text-[15px] text-cyan-400 font-light"
+            >مشاهده همه -->
+          </span></a
+        >
+      </div>
+      <!--////////////////////////////////////////////////// -->
+      <div class="w-[98%] h-[500px] m-auto">
+        <div class="swiper mySwiper2">
+          <div id="slider7" class="swiper-wrapper">
+            <!-- <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/h1.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >کوله پشتی مسافرتی، ورزشی و لپ تاپ 15.6 اینچ بنج با ظرفیت
+                    بزرگ BANGE BG-3029</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >10%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >7,500,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >6,782,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/h2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/h3.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/h4.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide rounded-[10px] hover:shadow-2xl">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240px] m-auto">
+                    <img src="./img/d2.webp" alt="bb" class="" />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro
+                    R03</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >28%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,588,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >4,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end swiper7 -->
+
+    <!-- start brands -->
+    <div class="w-[95%] h-[200px] rounded-[10px] shadow-2xl m-auto py-3 px-10">
+      <div class="w-full h-[40%] flex justify-between items-center">
+        <span class="text-[18px] text-[#2e343b] font-bold">برند ها</span>
+        <a href="#"
+          ><span class="text-[15px] text-cyan-400 font-light"
+            >مشاهده همه برند ها</span
+          ></a
+        >
+      </div>
+      <div class="w-[98%] h-[70px] m-auto">
+        <div class="swiper mySwiper3">
+          <div id="sliderBrand" class="swiper-wrapper">
+            <!-- <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra1.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra2.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra3.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra4.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra5.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra6.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra7.webp"
+                  alt=""
+                  class="rounded-[10px] w-full h-full p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra8.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra9.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra10.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra11.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra12.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra13.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra1.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra12.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra2.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra3.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra4.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra5.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra6.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra7.webp"
+                  alt=""
+                  class="rounded-[10px] w-full h-full p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra8.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra9.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra10.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra11.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra12.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra13.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="w-full h-full inline-block rounded-[10px]">
+                <img
+                  src="./img/bra1.webp"
+                  alt=""
+                  class="w-full h-full rounded-[10px] p-2 object-cover"
+                />
+              </a>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end brands -->
+
+    <!-- start vlogs -->
+    <div
+      class="w-[95%] h-[423px] rounded-[10px] shadow-2xl m-auto py-3 px-10 mb-10"
+    >
+      <div class="w-full h-[40%] flex justify-between items-center">
+        <span class="text-[18px] text-[#2e343b] font-bold">وبلاگ</span>
+        <a href="#"
+          ><span class="text-[15px] text-cyan-400 font-light"
+            >مشاهده بیشتر --></span
+          ></a
+        >
+      </div>
+      <div class="w-[99%] h-[60%] m-auto">
+        <div class="swiper mySwiper4">
+          <div id="sliderVlogs" class="swiper-wrapper">
+            <!-- <div
+              class="swiper-slide rounded-[10px] hover:shadow-2xl flex flex-col justify-around items-center"
+            >
+              <a href="#" class="inline-block w-[99%] h-[209px]">
+                <div class="w-full h-full">
+                  <img
+                    src="./img/vlo1.webp"
+                    alt="Vlogs"
+                    class="w-full h-full rounded-[5px]"
+                  />
+                </div>
+              </a>
+              <a
+                href="#"
+                class="inline-blocks w-[324px] text-[14px] text-[#7e7e7e]"
+                >وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت</a
+              >
+            </div>
+            <div
+              class="swiper-slide rounded-[10px] hover:shadow-2xl flex flex-col justify-around items-center"
+            >
+              <a href="#" class="inline-block w-[99%] h-[209px]">
+                <div class="w-full h-full">
+                  <img
+                    src="./img/vlo2.webp"
+                    alt="Vlogs"
+                    class="w-full h-full rounded-[5px]"
+                  />
+                </div>
+              </a>
+              <a
+                href="#"
+                class="inline-blocks w-[324px] text-[14px] text-[#7e7e7e]"
+                >وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت</a
+              >
+            </div>
+            <div
+              class="swiper-slide rounded-[10px] hover:shadow-2xl flex flex-col justify-around items-center"
+            >
+              <a href="#" class="inline-block w-[99%] h-[209px]">
+                <div class="w-full h-full">
+                  <img
+                    src="./img/vlo3.webp"
+                    alt="Vlogs"
+                    class="w-full h-full rounded-[5px]"
+                  />
+                </div>
+              </a>
+              <a
+                href="#"
+                class="inline-blocks w-[324px] text-[14px] text-[#7e7e7e]"
+                >وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت</a
+              >
+            </div>
+            <div
+              class="swiper-slide rounded-[10px] hover:shadow-2xl flex flex-col justify-around items-center"
+            >
+              <a href="#" class="inline-block w-[99%] h-[209px]">
+                <div class="w-full h-full">
+                  <img
+                    src="./img/vlo4.webp"
+                    alt="Vlogs"
+                    class="w-full h-full rounded-[5px]"
+                  />
+                </div>
+              </a>
+              <a
+                href="#"
+                class="inline-blocks w-[324px] text-[14px] text-[#7e7e7e]"
+                >وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت</a
+              >
+            </div>
+            <div
+              class="swiper-slide rounded-[10px] hover:shadow-2xl flex flex-col justify-around items-center"
+            >
+              <a href="#" class="inline-block w-[99%] h-[209px]">
+                <div class="w-full h-full">
+                  <img
+                    src="./img/vlo1.webp"
+                    alt="Vlogs"
+                    class="w-full h-full rounded-[5px]"
+                  />
+                </div>
+              </a>
+              <a
+                href="#"
+                class="inline-blocks w-[324px] text-[14px] text-[#7e7e7e]"
+                >وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت</a
+              >
+            </div>
+            <div
+              class="swiper-slide rounded-[10px] hover:shadow-2xl flex flex-col justify-around items-center"
+            >
+              <a href="#" class="inline-block w-[99%] h-[209px]">
+                <div class="w-full h-full">
+                  <img
+                    src="./img/vlo1.webp"
+                    alt="Vlogs"
+                    class="w-full h-full rounded-[5px]"
+                  />
+                </div>
+              </a>
+              <a
+                href="#"
+                class="inline-blocks w-[324px] text-[14px] text-[#7e7e7e]"
+                >وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت</a
+              >
+            </div>
+            <div
+              class="swiper-slide rounded-[10px] hover:shadow-2xl flex flex-col justify-around items-center"
+            >
+              <a href="#" class="inline-block w-[99%] h-[209px]">
+                <div class="w-full h-full">
+                  <img
+                    src="./img/vlo1.webp"
+                    alt="Vlogs"
+                    class="w-full h-full rounded-[5px]"
+                  />
+                </div>
+              </a>
+              <a
+                href="#"
+                class="inline-blocks w-[324px] text-[14px] text-[#7e7e7e]"
+                >وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت</a
+              >
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end vlogs -->
+
+    <!-- start zemanat -->
+    <div
+      class="hidden md:block w-[100%] h-[300px] rounded-[10px] m-auto py-3 px-10my-[50px]"
+    >
+      <div
+        class="w-[95%] h-[162px] rounded-[10px] m-auto my-10 py-3 px-10 shadow-2xl flex"
+        id="zemanat"
+      >
+        <!-- <div class="w-[25%] h-full flex justify-center items-center flex-col">
+          <img
+            src="./img/zema4.svg"
+            alt="zemanatPic"
+            class="w-[47px] h-[47px]"
+          />
+          <span class="text-[#2e343b] text-[16px] font-medium align-middle py-2"
+            >ضمانت اصل بودن کالا</span
+          >
+          <span class="text-[#7e7e7e] text-[12px] font-light align-middle"
+            >تضمین اصالت و گارانتی</span
+          >
+        </div>
+
+        <div class="w-[25%] h-full flex justify-center items-center flex-col">
+          <img
+            src="./img/zema3.svg"
+            alt="zemanatPic"
+            class="w-[47px] h-[47px]"
+          />
+          <span class="text-[#2e343b] text-[16px] font-medium align-middle py-2"
+            >ضمانت اصل بودن کالا</span
+          >
+          <span class="text-[#7e7e7e] text-[12px] font-light align-middle"
+            >تضمین اصالت و گارانتی</span
+          >
+        </div>
+
+        <div class="w-[25%] h-full flex justify-center items-center flex-col">
+          <img
+            src="./img/zema2.svg"
+            alt="zemanatPic"
+            class="w-[47px] h-[47px]"
+          />
+          <span class="text-[#2e343b] text-[16px] font-medium align-middle py-2"
+            >ضمانت اصل بودن کالا</span
+          >
+          <span class="text-[#7e7e7e] text-[12px] font-light align-middle"
+            >تضمین اصالت و گارانتی</span
+          >
+        </div>
+
+        <div class="w-[25%] h-full flex justify-center items-center flex-col">
+          <img
+            src="./img/zema1.svg"
+            alt="zemanatPic"
+            class="w-[47px] h-[47px]"
+          />
+          <span class="text-[#2e343b] text-[16px] font-medium align-middle py-2"
+            >ضمانت اصل بودن کالا</span
+          >
+          <span class="text-[#7e7e7e] text-[12px] font-light align-middle"
+            >تضمین اصالت و گارانتی</span
+          >
+        </div> -->
+      </div>
+    </div>
+    <!-- end zemanat -->
+
+    <!-- start rahnama -->
+    <div class="w-[95%] mx-auto py-3 px-4 md:px-10 mb-10 border-b-2">
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <!-- ردیف اول - دو آیتم -->
+        <div id="rahnama" class="flex flex-col sm:flex-row gap-4 w-full md:w-1/2">
+          <!-- آیتم اول -->
+          <!-- <div class="w-full sm:w-1/2 flex flex-col mb-4 lg:mb-0">
+            <span class="text-[#2e343b] text-[16px] font-bold">
+              راهنمای خرید از جانبی
+            </span>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >ثبت سفارش</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >رویه ارسال سفارشات</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >پیگیری سفارش</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >راهنمای پرداخت</a
+              >
+            </div>
+          </div>
+
+          <div class="w-full sm:w-1/2 flex flex-col mb-4 lg:mb-0">
+            <span class="text-[#2e343b] text-[16px] font-bold"
+              >خدمات مشتریان</span
+            >
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >پاسخ به سوالات متداول</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >رویه بازگرداندن کالا</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >شرایط استفاده</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >حریم خصوصی</a
+              >
+            </div>
+          </div> -->
+        </div>
+
+        <!-- ردیف دوم - دو آیتم -->
+        <div class="flex flex-col sm:flex-row gap-4 w-full md:w-1/2">
+          <!-- آیتم سوم -->
+          <div id="rahnama2" class="w-full sm:w-1/2 flex flex-col mb-4 lg:mb-0">
+            <!-- <span class="text-[#2e343b] text-[16px] font-bold">جانبی</span>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >درباره جانبی</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >تماس با جانبی</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >همکاری با جانبی</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >شماره حساب‌های جانبی</a
+              >
+            </div>
+            <div class="w-full py-2">
+              <a
+                href="#"
+                class="w-full text-[#474747] text-[14px] font-extralight"
+                >وبلاگ جانبی</a
+              >
+            </div> -->
+          </div>
+
+          <!-- آیتم چهارم -->
+          <div id="rahnama3" class="w-full sm:w-1/2 flex flex-col">
+            <!-- <span class="text-[#2e343b] text-[16px] font-bold my-3"
+              >دریافت اپلیکیشن</span
+            >
+            <div class="w-full flex flex-col items-start gap-3">
+              <div class="w-[180px] h-[55px] shadow-2xl">
+                <a
+                  href="#"
+                  class="w-full h-full flex justify-center items-center gap-2"
+                >
+                  <i class="fa-brands fa-android text-[#666] text-[13px]"></i>
+                  <span class="text-[#666] text-[13px]"
+                    >دانلود اپلیکیشن اندروید</span
+                  >
+                </a>
+              </div>
+              <img
+                src="./img/downPic.webp"
+                alt="downloadPic"
+                class="w-full h-auto max-w-[333px]"
+              />
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- end rahnama -->
+
+    <!-- start zir rahnama -->
+    <div class="md:w-[95%] m-auto py-10 px-10 mb-10 flex flex-col md:flex-row">
+      <!-- ستون اطلاعات تماس -->
+      <div id="zirRahnama" class="w-full md:w-[33%] flex flex-col mb-4 md:mb-0">
+        <!-- <span class="text-[#2e343b] text-[16px] font-light pb-5"
+          >پاسخگوی شما هستیم: شنبه تا چهارشنبه ۹-۱۷ . پنج شنبه ۹-۱۴</span
+        >
+        <div class="w-full flex flex-col sm:flex-row">
+          <div class="w-full sm:w-[50%] mb-2 sm:mb-0">
+            <i
+              class="fa-solid fa-phone text-[#0089ff] font-light text-[20px]"
+            ></i>
+            <span class="text-[#333] font-light text-[16px]">021-62999977</span>
+          </div>
+
+          <div class="w-full sm:w-[50%]">
+            <i
+              class="fa-solid fa-envelope text-[#0089ff] font-light text-[20px]"
+            ></i>
+            <span class="text-[#333] font-light text-[16px]"
+              >info@janebi.com</span
+            >
+          </div>
+        </div> -->
+      </div>
+
+      <!-- ستون شبکه‌های اجتماعی -->
+      <div
+        id="zirRahnama3" class="w-full md:w-[33%] flex justify-center md:justify-start mb-4 md:mb-0"
+      >
+         <!-- <div class="w-[14%] mr-2">
+          <i
+            class="fa-brands fa-telegram text-[#ccc] text-[44px] hover:text-[#007bff] transition-all"
+          ></i>
+        </div> 
+
+        <div class="w-[14%] mr-2">
+          <i
+            class="fa-brands fa-instagram text-[#ccc] text-[44px] hover:text-[#007bff] transition-all"
+          ></i>
+        </div>
+
+        <div class="w-[14%] mr-2">
+          <i
+            class="fa-brands fa-x-twitter text-[#ccc] text-[44px] hover:text-[#007bff] transition-all"
+          ></i>
+        </div>
+
+        <div class="w-[14%] mr-2">
+          <i
+            class="fa-brands fa-linkedin text-[#ccc] text-[44px] hover:text-[#007bff] transition-all"
+          ></i>
+        </div>
+
+        <div class="w-[14%] mr-2">
+          <i
+            class="fa-solid fa-video text-[#ccc] text-[44px] hover:text-[#007bff] transition-all"
+          ></i>
+        </div>
+
+        <div class="w-[14%]">
+          <i
+            class="fa-brands fa-facebook text-[#ccc] text-[44px] hover:text-[#007bff] transition-all"
+          ></i>
+        </div> -->
+      </div>
+
+      
+      <div id="zir" class="w-full md:w-[33%] flex justify-center md:justify-evenly">
+        <!-- <div class="w-[100px] h-[100px] cursor-pointer mr-2 md:mr-0">
+          <img src="./img/zir1.svg" alt="IDKPic" class="w-[150px] h-[130px]" />
+        </div>
+        <div class="w-[100px] h-[100px] cursor-pointer mr-2 md:mr-0">
+          <img src="./img/zir2.webp" alt="IDKPic" class="w-[150px] h-[130px]" />
+        </div>
+        <div class="w-[100px] h-[100px] cursor-pointer mr-2 md:mr-0">
+          <img src="./img/zir3.webp" alt="IDKPic" class="w-[150px] h-[130px]" />
+        </div>
+        <div class="w-[100px] h-[100px] cursor-pointer">
+          <img src="./img/zir4.webp" alt="IDKPic" class="w-[150px] h-[130px]" />
+        </div> -->
+      </div>
+    </div>
+
+    <!-- end zir rahnama -->
+
+    <!-- start text -->
+    <div id="text1" class="w-[100%] bg-[#F5F5F5] py-10">
+      <!-- <p
+        class="w-[93%] mx-auto text-[#2e343b] text-[14px] font-extralight text-justify"
+      >
+        فروشگاه اینترنتی تخصصی جانبی <br />زمان یکی از با ارزش ترین سرمایه های
+        انسانی است که باید از آن به بهترین نحو ممکن استفاده شود. اهمیت زمان
+        آنقدر برای بشر شناخته شده بود که همواره سعی داشته و دارد، تا برای رسیدن
+        به اهداف خود کوتاه ترین مسیر را انتخاب کند. مسیری که او را زودتر به هدف
+        مورد نظر خود برساند. در سال های اخیر با فراگیر شدن گجت های هوشمند مثل
+        موبایل، تبلت و یا ابزارهای الکترونیکی دیگر مثل لپ تاپ، دوربین، کنسول
+        بازی و... سبب شد شاخه ای جدید در بازار شکل بگیرد که هدف از آن رفع
+        نیازهای جانبی از گروه محصولات باشد.
+      </p>
+      <p
+        class="w-[93%] mx-auto text-[#7e7e7e] text-[12px] font-extralight text-justify pt-15"
+      >
+        استفاده از مطالب
+        <span class="text-[#0089ff] text-[12px]">فروشگاه اینترنتی جانبی</span>
+        فقط برای مقاصد غیر تجاری و با ذکر منبع بلامانع است. کليه حقوق اين سايت
+        محفوظ می‌باشد
+      </p> -->
+    </div>
+    <!-- end text -->
+
+    <!-- ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+    <script type="module" src="./main.js"></script>
+    <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+    <!--swiper1 -->
+    <script>
+      var swiper = new Swiper(".mySwiper1", {
+        spaceBetween: 30,
+        centeredSlides: true,
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+      });
+    </script>
+    <!--swiper1 -->
+    <!--swiper2 -->
+
+    <script>
+      var swiper = new Swiper(".mySwiper2", {
+        slidesPerView: 5.5,
+        spaceBetween: 30,
+        freeMode: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints: {
+          300: {
+            slidesPerView: 2,
+            spaceBetween: 16,
+          },
+          640: {
+            slidesPerView: 2.5,
+            spaceBetween: 16,
+          },
+          768: {
+            slidesPerView: 3.5,
+            spaceBetween: 20,
+          },
+          1024: {
+            slidesPerView: 5.5,
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
+
+    <!--swiper2 -->
+    <!-- swiper3 -->
+    <script>
+      var swiper = new Swiper(".mySwiper3", {
+        spaceBetween: 30,
+        slidesPerView: 9.5,
+        autoplay: {
+          delay: 600,
+          disableOnInteraction: false,
+        },
+        breakpoints: {
+          300: {
+            slidesPerView: 2,
+            spaceBetween: 16,
+          },
+          640: {
+            slidesPerView: 2.5,
+            spaceBetween: 16,
+          },
+          768: {
+            slidesPerView: 3.5,
+            spaceBetween: 20,
+          },
+          1024: {
+            slidesPerView: 9.5,
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
+    <!-- swiper3 -->
+    <!-- swiper4 -->
+    <script>
+      var swiper = new Swiper(".mySwiper4", {
+        slidesPerView: 4,
+        spaceBetween: 30,
+        freeMode: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints: {
+          300: {
+            slidesPerView: 2,
+            spaceBetween: 16,
+          },
+          640: {
+            slidesPerView: 2.5,
+            spaceBetween: 16,
+          },
+          768: {
+            slidesPerView: 3.5,
+            spaceBetween: 20,
+          },
+          1024: {
+            slidesPerView: 5.5,
+            spaceBetween: 30,
+          },
+        },
+      });
+    </script>
+    <!-- swiper4 -->
+  </body>
+</html>
+<!-- <div class="swiper-slide rounded-[10px]">
+              <div class="">
+                <a href="#" class="">
+                  <div class="w-[100%] h-[240] m-auto">
+                    <img src="./img/529013.webp" alt="bb" class= />
+                  </div>
+                  <span
+                    class="inline-block my-4 w-[85%] text-[#2e343b] text-[13px] font-medium"
+                    >پاوربانک 5000 فیلیپس philips مدل 2552v با قابلیت شارژ اپل
+                    واچ</span
+                  >
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="w-[25px] h-[20px] bg-[#e8f3fe] text-[#0089ff] text-[12px] font-medium mx-2 flex justify-center items-center rounded-[4px]"
+                      >8%</span
+                    >
+                    <span
+                      class="text-[#ccc] text-[14px] font-semibold line-through mx-2"
+                      >2,100,000</span
+                    >
+                  </div>
+                  <div class="w-[85%] flex m-auto my-3">
+                    <span
+                      class="text-[18px] font-semiboldbold mx-1 flex justify-center items-center"
+                      >1,930,000</span
+                    >
+                    <span class="text-[#2e343b] text-[13px] font-light #2e343b"
+                      >تومان</span
+                    >
+                  </div>
+                  <div class="w-[88%] flex justify-between m-auto mb-3">
+                    <span
+                      class="text-[11px] font-semibold bg-[#0089ff] bg-[#e8f3fe] rounded-[4px] p-0.5 text-[#0089ff]"
+                      >خرید اقساطی</span
+                    >
+                    <span
+                      class="text-[11px] font-semibold bg-[#ffeaeb] text-[#da1e27] rounded-[4px] p-0.5"
+                      >موجودی:5</span
+                    >
+                  </div>
+                </a>
+              </div>
+            </div> -->

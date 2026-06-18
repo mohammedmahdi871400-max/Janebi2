@@ -1,0 +1,1137 @@
+{
+  "story": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/circe.jpg",
+      "text": "ابزار"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/cir1.jpg",
+      "text": "کوله بنج"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/cir2.jpg",
+      "text": "ابزار"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/cir3.jpg",
+      "text": "ریش تراش"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/cir5.jpg",
+      "text": "فندک اتمی"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/circe.jpg",
+      "text": "ابزار"
+    }
+    
+  ],
+
+  "slider1": [
+    {
+      "id": 1,
+      "image": "https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+    },
+    {
+      "id": 2,
+      "image": "https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+    },
+    {
+      "id": 3,
+      "image": "https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+    },
+    {
+      "id": 4,
+      "image": "https://janebi.com/janebi/9fd2/files/normal/528053.jpg"
+    }
+  ],
+  "slider2": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/a3.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "3%",
+      "text3": "5,100,000",
+      "text4": "1,000,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:1"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/a3.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:6"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/529013.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "80%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:15"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 9,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 10,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 11,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 12,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 13,
+      "image": "http://localhost:5173/img/a2.webp",
+      "text1": "پاور بانک 500 فیلیپس philips مدل 2552v با قابلیت شارژر اپل ",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    }
+  ],
+  "slider3": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/b1.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/b2.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/b4.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/b1.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/b1.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/b2.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:5173/img/b4.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:5173/img/b1.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 9,
+      "image": "http://localhost:5173/img/b1.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 10,
+      "image": "http://localhost:5173/img/b2.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 11,
+      "image": "http://localhost:5173/img/b4.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 12,
+      "image": "http://localhost:5173/img/b1.webp",
+      "text1": "کوله پشتی لپ تاپ 15.6 اینچ سفری یو اس بی دار بنج BANGE",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    }
+  ],
+  "double": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/c1.webp"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/c2.webp"
+    }
+  ],
+  "slider4": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/d1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/d2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/d3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/d4.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/d1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/d2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:5173/img/d3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:5173/img/d4.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 9,
+      "image": "http://localhost:5173/img/d1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 10,
+      "image": "http://localhost:5173/img/d2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 11,
+      "image": "http://localhost:5173/img/d3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 12,
+      "image": "http://localhost:5173/img/d4.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    }
+  ],
+  "four": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/e1.webp"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/e2.webp"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/e3.webp"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/e4.webp"
+    }
+  ],
+  "slider5": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/f1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/f5.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/f3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/f4.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/f1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/f5.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:5173/img/f3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:5173/img/f4.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 9,
+      "image": "http://localhost:5173/img/f1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 10,
+      "image": "http://localhost:5173/img/f5.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 11,
+      "image": "http://localhost:5173/img/f3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 12,
+      "image": "http://localhost:5173/img/f4.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    }
+  ],
+  "slider6": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/g1.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/g2.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/g3.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/g4.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/g1.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/g2.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:5173/img/g3.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:5173/img/g4.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 9,
+      "image": "http://localhost:5173/img/g1.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 10,
+      "image": "http://localhost:5173/img/g2.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 11,
+      "image": "http://localhost:5173/img/g3.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 12,
+      "image": "http://localhost:5173/img/g4.webp",
+      "text1": "کیف کراس بادی مدل FASHION ضدآب و قفل امنیتی",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    }
+  ],
+  "slider7": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/h1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/h2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/h3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/d2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/h1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/h2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:5173/img/h3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:5173/img/d2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 9,
+      "image": "http://localhost:5173/img/h1.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 10,
+      "image": "http://localhost:5173/img/h2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 11,
+      "image": "http://localhost:5173/img/h3.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    },
+    {
+      "id": 12,
+      "image": "http://localhost:5173/img/d2.webp",
+      "text1": "تقویت کننده وای فای پرو شیائومی Mi Wi-Fi Range Extender Pro",
+      "text2": "8%",
+      "text3": "2,100,000",
+      "text4": "1,930,000",
+      "text5": "خرید اقصاطی",
+      "text6": "موجودی:5"
+    }
+  ],
+  "sliderBrand": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/bra7.webp"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/bra1.webp"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/bra3.webp"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/bra10.webp"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/bra7.webp"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/bra1.webp"
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:5173/img/bra3.webp"
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:5173/img/bra10.webp"
+    },
+    {
+      "id": 9,
+      "image": "http://localhost:5173/img/bra7.webp"
+    },
+    {
+      "id": 10,
+      "image": "http://localhost:5173/img/bra1.webp"
+    },
+    {
+      "id": 11,
+      "image": "http://localhost:5173/img/bra3.webp"
+    },
+    {
+      "id": 12,
+      "image": "http://localhost:5173/img/bra10.webp"
+    },
+    {
+      "id": 13,
+      "image": "http://localhost:5173/img/bra7.webp"
+    },
+    {
+      "id": 14,
+      "image": "http://localhost:5173/img/bra1.webp"
+    },
+    {
+      "id": 15,
+      "image": "http://localhost:5173/img/bra3.webp"
+    },
+    {
+      "id": 16,
+      "image": "http://localhost:5173/img/bra10.webp"
+    }
+  ],
+  "sliderVlogs": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/vlo1.webp",
+      "text": "وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/vlo2.webp",
+      "text": "وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/vlo3.webp",
+      "text": "وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/vlo4.webp",
+      "text": "وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت"
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:5173/img/vlo1.webp",
+      "text": "وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت"
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:5173/img/vlo2.webp",
+      "text": "وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت"
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:5173/img/vlo3.webp",
+      "text": "وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت"
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:5173/img/vlo4.webp",
+      "text": "وسایل مورد نیاز سفر؛ چک لیست جامع لوازم ضروری مسافرت"
+    }
+  ],
+  "zemanat": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/zema4.svg",
+      "text1": "ضمانت اصل بودن کالا",
+      "text2": "تضمین اصالت و گارانتی"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/zema3.svg",
+      "text1": "ضمانت اصل بودن کالا",
+      "text2": "تضمین اصالت و گارانتی"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/zema2.svg",
+      "text1": "ضمانت اصل بودن کالا",
+      "text2": "تضمین اصالت و گارانتی"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/zema1.svg",
+      "text1": "ضمانت اصل بودن کالا",
+      "text2": "تضمین اصالت و گارانتی"
+    }
+  ],
+  "rahnama": [
+    {
+      "id": 1,
+      "span": "راهنمای خرید از جانبی",
+      "text1": "ثبت سفارش",
+      "text2": "رویه ارسال سفارشات",
+      "text3": "پیگیری سفارش",
+      "text4": "راهنمای پرداخت"
+    },
+    {
+      "id": 2,
+      "span": "خدمات مشتریان",
+      "text1": "پاسخ به سوالات متداول",
+      "text2": "رویه بازگرداندن کالا",
+      "text3": "شرایط استفاده",
+      "text4": "حریم خصوصی"
+    }
+  ],
+  "rahnama2": [
+    {
+      "id": 1,
+      "span": "جانبی",
+      "text1": "درباره جانبی",
+      "text2": "تماس با جانبی",
+      "text3": "همکاری با جانبی",
+      "text4": "شماره حساب‌های جانبی",
+      "text5": "وبلاگ جانبی"
+    }
+  ],
+  "rahnama3": [
+    {
+      "id": 1,
+      "span": "دریافت اپلیکیشن",
+      "span2": "دانلود اپلیکیشن اندروید",
+      "image": "http://localhost:5173/img/downPic.webp"
+    }
+  ],
+  "zirRahnama": [
+    {
+      "id": 1,
+      "span1": "پاسخگوی شما هستیم: شنبه تا چهارشنبه ۹-۱۷ . پنج شنبه ۹-۱۴",
+      "span2": "021-62999977",
+      "span3": "info@janebi.com"
+    }
+  ],
+  "zirRahnama3": [
+    { "id": 1, "i": "fa-brands fa-telegram" },
+    { "id": 2, "i": "fa-brands fa-instagram" },
+    { "id": 3, "i": "fa-brands fa-x-twitter" },
+    { "id": 4, "i": "fa-brands fa-linkedin" },
+    { "id": 5, "i": "fa-solid fa-video" },
+    { "id": 6, "i": "fa-brands fa-facebook" }
+  ],
+  "zirRahnama2": [
+    {
+      "id": 1,
+      "image": "http://localhost:5173/img/zir1.svg"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/zir2.webp"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/zir3.webp"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/zir4.webp"
+    }
+  ],
+  "text": [
+    {
+      "id": 1,
+      "text": "فروشگاه اینترنتی تخصصی جانبی ",
+      "text2": "زمان یکی از با ارزش ترین سرمایه های  انسانی است که باید از آن به بهترین نحو ممکن استفاده شود. اهمیت زمان آنقدر برای بشر شناخته شده بود که همواره سعی داشته و دارد، تا برای رسیدن به اهداف خود کوتاه ترین مسیر را انتخاب کند. مسیری که او را زودتر به هدف مورد نظر خود برساند. در سال های اخیر با فراگیر شدن گجت های هوشمند مثل موبایل، تبلت و یا ابزارهای الکترونیکی دیگر مثل لپ تاپ، دوربین، کنسول بازی و... سبب شد شاخه ای جدید در بازار شکل بگیرد که هدف از آن رفع نیازهای جانبی از گروه محصولات باشد.",
+      "text3": "استفاده از مطالب",
+      "text4": "فقط برای مقاصد غیر تجاری و با ذکر منبع بلامانع است. کليه حقوق اين سايت محفوظ می‌باشد"
+    }
+  ],
+  "ersal": [
+    {
+      "id": 1,
+      "text1": "ارسال",
+      "text2": "رایگان",
+      "text3": ":برای خرید اول با کد",
+      "text4": "FREE07"
+    }
+  ],
+  "input": [
+    {
+      "id": 1,
+      "text": "دنبال چه لوازمی هستید؟",
+      "i": "fa-solid fa-magnifying-glass fa-xl"
+    }
+  ],
+  "login": [
+    {
+      "id": 1,
+      "iCart": "fa-solid fa-cart-shopping fa-2x",
+      "text1": "خوش آمدی",
+      "text2": "ورود به حساب کاربری",
+      "iUser": "fa-solid fa-user fa-2x"
+    }
+  ],
+  "holder": [
+    {
+      "id": 1,
+      "text1": "هولدر موبایل"
+    },
+    {
+      "id": 1,
+      "text1": "هندزفری بلوتوث"
+    },
+    {
+      "id": 1,
+      "text1": "اسپیکر بلوتوث"
+    },
+    {
+      "id": 1,
+      "text1": "تجهیزات سلامتی"
+    },
+    {
+      "id": 1,
+      "text1": "کوله و کیف لپ تاپ"
+    },
+    {
+      "id": 1,
+      "text1": "مبدل و رابط"
+    },
+    {
+      "id": 1,
+      "text1": "هندزفری"
+    }
+  ],
+  "container":[
+    {
+      "id":1,
+      "span":"دسته‌بندی محصولات"
+    },
+    {
+      "id":2,
+      "span":"پیشنهاد ویژه"
+    },
+    {
+      "id":3,
+      "span":" پرفروش ترین"
+    },
+    {
+      "id":4,
+      "span":"جدیدترین ها"
+    },
+    {
+      "id":5,
+      "span":"وبلاگ"
+    }
+  ],
+  "storyHidden":[
+     {
+      "id": 1,
+      "image": "http://localhost:5173/img/cir1.jpg",
+      "text": "کوله بنج"
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:5173/img/cir2.jpg",
+      "text": "ابزار"
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:5173/img/cir3.jpg",
+      "text": "ریش تراش"
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:5173/img/cir5.jpg",
+      "text": "فندک اتمی"
+    }
+  ]
+}
